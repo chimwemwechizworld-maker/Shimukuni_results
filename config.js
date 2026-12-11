@@ -1,7 +1,7 @@
 // EDIT THIS FILE. The anon key is public by design. Never put secret keys here.
 const CFG = {
-  SUPABASE_URL: 'https://YOUR-PROJECT.supabase.co',
-  SUPABASE_ANON_KEY: 'YOUR-ANON-KEY',
+  SUPABASE_URL: 'https://iifqwozibauypsnwpuiq.supabase.co',
+  SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlpZnF3b3ppYmF1eXBzbndwdWlxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5ODk3MjEsImV4cCI6MjExMjU2NTcyMX0.6dl-LRC9bLdAOsTLugv4iF5FnFoHsZ03kkNz8v8t3H0',
   PASS_MARK: 40,
   // Placeholder links: replace with your real Google Drive share links (set sharing to "Anyone with the link").
   LOGO_URL:  'https://drive.google.com/file/d/LOGO_FILE_ID/view',
